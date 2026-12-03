@@ -1,3 +1,5 @@
+> **Archived.** Last purpose: split a development plan across parallel agents in separate context windows. Do not resurrect unless asked.
+
 # roster
 
 Split a development plan across parallel AI agents, each working in its own context window.
